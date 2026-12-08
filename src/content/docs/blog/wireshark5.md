@@ -1,10 +1,9 @@
 ---
 title: "Wireshark 5 : Les Nouvelles Fonctionnalités d'une Version Majeure"
 description: "Découvrez les améliorations majeures de Wireshark 5 : performance optimisée, nouvelle interface, support étendu des protocoles modernes et bien plus."
-pubDate: 2026-12-08
+date: 2026-12-08
 author: "Karim"
 tags: ["wireshark", "réseau", "analyse", "outils", "sécurité"]
-category: "Outils"
 draft: false
 ---
 
