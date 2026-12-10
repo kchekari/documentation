@@ -1,6 +1,6 @@
 ---
 title: "Hyper-V : Ajout d'un LAN virtuel"
-tableOfContents: true
+tableOfContents: false
 sidebar:
   label: "Hyper-V - Ajout d'un LAN virtuel"
 date: 2026-12-10
